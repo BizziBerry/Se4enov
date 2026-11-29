@@ -100,7 +100,13 @@ benchmark/build_portion_items.py, names_en.py                    вопросы 
 
 # English summary
 
-Internship project for **Sechenov University** (Continuing Medical Education): an AI system that classifies grocery receipt lines (from the Russian Federal Tax Service receipt app) into food categories, so that purchases can be turned into nutrition data for diet assessment. Landing page: https://ai-hunter.ru/sechenovskiy. My role: data analysis and preprocessing, TF-IDF features, training and evaluating the classifiers (MLP, Logistic Regression, SVM, Naive Bayes), data visualisation, and the Telegram bot fine_diet_bot with the trained model integrated. The project continues as the Telegram bot [FineDiet](https://github.com/BizziBerry/finediet-bot).
+Internship project for **Sechenov University** (Continuing Medical Education): an AI system that classifies grocery receipt lines (from the Russian Federal Tax Service receipt app) into food categories, so that purchases can be turned into nutrition data for diet assessment. 
+
+Landing page: https://ai-hunter.ru/sechenovskiy. 
+
+My role: data analysis and preprocessing, TF-IDF features, training and evaluating the classifiers (MLP, Logistic Regression, SVM, Naive Bayes), data visualisation, and the Telegram bot fine_diet_bot with the trained model integrated. 
+
+The project continues as the Telegram bot [FineDiet](https://github.com/BizziBerry/finediet-bot).
 
 - **Receipt line classification** ([notebook](https://www.kaggle.com/code/bizziberri/russian-receipts-food-classification-baselines), [dataset](https://www.kaggle.com/datasets/bizziberri/purchase-data)): 82k labelled lines, 1,053 categories. A linear SVM on word + character n-gram TF-IDF reaches **0.912 accuracy / 0.688 macro F1** on a 20% hold-out (best word-only baseline: 0.862 / 0.537); rare categories account for most of the macro-F1 gap.
 - **From receipts to nutrients** ([notebook](https://www.kaggle.com/code/bizziberri/russian-grocery-usda-nutrients-quick-start), [dataset](https://www.kaggle.com/datasets/bizziberri/russian-grocery-categories-to-usda-nutrients)): 771 categories mapped to USDA FoodData Central (CC0), 24 nutrients per 100 g, with a flag for US fortification; 83% of food receipt lines get nutrients.
