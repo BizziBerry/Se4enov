@@ -1,0 +1,8 @@
+# Kaggle Python image
+pandas
+numpy
+scikit-learn
+scipy
+matplotlib
+openpyxl          # чтение .xlsx датасета
+kaggle-benchmarks # только для задач в benchmark/ (запускаются на Kaggle Benchmarks)

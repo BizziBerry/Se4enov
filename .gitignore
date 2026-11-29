@@ -1,0 +1,11 @@
+# данные - на Kaggle, справочник и личные данные - не публикуются
+*.xlsx
+*.csv
+*.joblib
+*.db
+*.pdf
+.env
+kaggle.json
+.ipynb_checkpoints/
+__pycache__/
+.venv/
